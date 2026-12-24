@@ -7,3 +7,5 @@
 - Saved my first commit.
 ## Next step
 - Learn how to compare file changes.
+
+"I will practice Git every week."
