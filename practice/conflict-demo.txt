@@ -1,1 +1,2 @@
-My preferred learning tool is Git.
+My preferred learning tool is Git and documentation.
+
