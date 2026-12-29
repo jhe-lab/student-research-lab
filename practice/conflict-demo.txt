@@ -1,2 +1,1 @@
-My preferred learning tool is Git and documentation.
-
+My preferred learning tools are Git, Python and experiments. 
